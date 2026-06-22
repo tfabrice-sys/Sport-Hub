@@ -1,0 +1,12 @@
+{
+  "appId": "com.sporthub.app",
+  "appName": "Sport Hub",
+  "webDir": "build",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {},
+  "android": {
+    "allowMixedContent": true
+  }
+}

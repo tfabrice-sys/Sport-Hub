@@ -1,0 +1,158 @@
+.app-container {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px;
+  color: white;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px 0;
+}
+
+.app-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.app-header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.status-section,
+.features-section {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.status-section h2,
+.features-section h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.loading {
+  font-style: italic;
+  opacity: 0.8;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.error-box {
+  background: rgba(255, 59, 48, 0.2);
+  border: 2px solid rgba(255, 59, 48, 0.5);
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.error {
+  font-weight: bold;
+  color: #ff3b30;
+  margin-bottom: 10px;
+}
+
+.error-box p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.backend-url {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  opacity: 0.8;
+  word-break: break-all;
+}
+
+.success-box {
+  background: rgba(52, 211, 153, 0.2);
+  border: 2px solid rgba(52, 211, 153, 0.5);
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.success {
+  font-weight: bold;
+  color: #34d399;
+  margin-bottom: 10px;
+}
+
+.success-box p {
+  margin: 5px 0;
+}
+
+.features-section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.features-section li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 1.1rem;
+}
+
+.features-section li:last-child {
+  border-bottom: none;
+}
+
+.retry-btn {
+  background: white;
+  color: #667eea;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: auto;
+}
+
+.retry-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.retry-btn:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .app-wrapper {
+    padding: 15px;
+  }
+}
