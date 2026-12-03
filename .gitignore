@@ -32,3 +32,10 @@ ios/
 *.swp
 *.swo
 *~
+# Never commit local environment files or credentials
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
